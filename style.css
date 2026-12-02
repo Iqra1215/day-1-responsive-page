@@ -27,8 +27,9 @@ Doosra 1 = jagah kam ho to card chhota ho sakta hai.
     .cards{
         flex-direction:column;
     }
+    .card{flex:none;}
     header h1{
-        font-size:1rem;
+        font-size:1.2rem;
 
     }
 
