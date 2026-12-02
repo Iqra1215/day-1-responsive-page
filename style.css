@@ -8,3 +8,28 @@ header,footer{
     padding:20px;
     text-align:center;
 }
+.cards{
+    display:flex;
+    flex-wrap:wrap;
+    gap:16px;
+    padding:16px;
+
+}
+.card{
+    flex:1 1 250px;  /* Pehla 1 = jagah bachi ho to card barh sakta hai.
+Doosra 1 = jagah kam ho to card chhota ho sakta hai.
+250px = card ki pasandida chaudai kam az kam 250 pixel hai. Isse chhota hone par wo agli line mein chala jata hai*/
+    background:#f2f2f2;
+    padding:20px;
+    border-radius:8px;
+}
+@media(max-width:600px){
+    .cards{
+        flex-direction:column;
+    }
+    header h1{
+        font-size:1rem;
+
+    }
+
+}
